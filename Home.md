@@ -6,7 +6,6 @@
 
 A powerful tool to find and manage duplicate PDF files on your computer. PDF Duplicate Finder helps you identify and remove duplicate PDF documents, saving disk space and organizing your files more efficiently.
 
-![screenshot](assets/screenshot.png)
 
 ## ✨ Features
 
@@ -34,7 +33,7 @@ A powerful tool to find and manage duplicate PDF files on your computer. PDF Dup
   - PyMuPDF (fitz) — default and bundled via requirements
   - Ghostscript (for Wand) — install Ghostscript and set its executable path in Settings
 
-See [PREREQUISITES.md](PREREQUISITES.md) for platform-specific setup.
+See PREREQUISITES for platform-specific setup.
 
 ### Install from source
 
@@ -107,15 +106,15 @@ See [PREREQUISITES.md](PREREQUISITES.md) for platform-specific setup.
 
 ## Version History
 
-See [CHANGELOG.md](CHANGELOG.md) for a complete list of changes in each version.
+See CHANGELOG for a complete list of changes in each version.
 
 ## Contributing
 
-Contributions are welcome! Please read our [Contributing Guidelines](CONTRIBUTING.md) for details on how to contribute to this project.
+Contributions are welcome! Please read our Contributing Guidelines for details on how to contribute to this project.
 
 ## 📄 License
 
-This project is licensed under the GNU General Public License v3.0 - see the [LICENSE](LICENSE) file for details.
+This project is licensed under the GNU General Public License v3.0 - see the LICENSE file for details.
 
 ## 🙏 Acknowledgments
 
