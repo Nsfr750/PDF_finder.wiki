@@ -152,27 +152,13 @@ Significant performance improvements in version 3.0.0:
 - **Caching**: Intelligent caching to speed up repeated operations
 - **Background Processing**: Non-blocking operations for better responsiveness
 
-## 📚 Documentation
-
-- [User Guide](USER_GUIDE.md) - Comprehensive user documentation
-- [Changelog](CHANGELOG.md) - Version history and changes
-- [Contributing](CONTRIBUTING.md) - How to contribute to the project
-- [Security Policy](SECURITY.md) - Security guidelines and vulnerability reporting
-- [Project Structure](STRUCT.md) - Detailed project structure explanation
-- [Prerequisites](PREREQUISITES.md) - System requirements and setup
-- [To Do List](TO_DO.md) - Development roadmap and planned features
-
-## 🤝 Contributing
-
-We welcome contributions! Please see [CONTRIBUTING.md](CONTRIBUTING.md) for details.
-
 ## 🐛 Reporting Issues
 
 Found a bug? Please report it on our [GitHub Issues](https://github.com/Nsfr750/PDF_finder/issues) page.
 
 ## 📄 License
 
-This project is licensed under the GNU General Public License v3.0. See the [LICENSE](LICENSE) file for details.
+This project is licensed under the GNU General Public License v3.0. See the LICENSE for details.
 
 ## 🙏 Acknowledgments
 
@@ -186,7 +172,3 @@ This project is licensed under the GNU General Public License v3.0. See the [LIC
 - **Discussions**: [Join our community discussions](https://github.com/Nsfr750/PDF_finder/discussions)
 - **Email**: [nsfr750@yandex.com](mailto:nsfr750@yandex.com)
 - **Discord**: [Join our Discord server](https://discord.gg/ryqNeuRYjD)
-
----
-
-© Copyright 2025 Nsfr750 - All rights reserved
