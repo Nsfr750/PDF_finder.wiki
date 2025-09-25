@@ -2,9 +2,18 @@
 
 ### 🎉 Major Release - Critical Bug Fixes and System Improvements
 
+- [x] **Complete Codebase Refactoring and Reorganization**
+  - [x] Restructure entire application with improved organization and separation of concerns
+  - [x] Move all UI components to script/UI/ subdirectory for better modularity
+  - [x] Consolidate utility scripts in script/utils/ directory
+  - [x] Organize language management in script/lang/ directory
+  - [x] Update all import statements throughout the codebase for better maintainability
+  - [x] Resolve all ModuleNotFoundError issues after code reorganization
+  - [x] Improve code structure for easier navigation and future development
+
 - [x] **Complete Translation System Rewrite**
-  - [x] Convert translations from JSON format to Python modules (simple_translations.py)
-  - [x] Create enhanced SimpleLanguageManager class (simple_lang_manager.py)
+  - [x] Convert translations from JSON format to Python modules (script/lang/LANGUAGE-FILE.py)
+  - [x] Create enhanced SimpleLanguageManager class (script/lang/lang_manager.py)
   - [x] Improve translation loading performance and maintainability
   - [x] Add backward compatibility method get_current_language()
   - [x] Implement proper fallback mechanisms for translation keys
@@ -12,13 +21,22 @@
 - [x] **Critical Bug Fixes**
   - [x] Fix duplicates tree population issue where size, modified, and similarity columns were not being populated
   - [x] Fix double-click bug that opened 3 PDF viewers instead of 1
-  - [x] Resolve duplicate signal connection conflicts in main_window.py and ui.py
+  - [x] Resolve duplicate signal connection conflicts in script/UI/main_window.py and script/UI/ui.py
   - [x] Fix toolbar shifting issue during language changes
   - [x] Improve UI stability and signal handling throughout the application
+  - [x] Fix critical file deletion functionality issue
+    - [x] Remove duplicate on_delete_selected method from main.py that was overriding the correct implementation
+    - [x] Fix UI update logic to properly remove only files that were actually deleted from both file_list and duplicates_tree
+    - [x] Add detailed logging for deletion operations and UI updates
+    - [x] Resolve issue where only one selected file was being removed from UI even when multiple files were successfully deleted
+  - [x] Add maintenance script for cleaning Python cache files
+    - [x] Create script/clean_pycache.py with comprehensive cleanup functionality
+    - [x] Include support for dry-run mode, verbose output, and selective cleaning
+    - [x] Add command-line interface with multiple options and help documentation
 
 - [x] **Translation System Fixes**
   - [x] Fix all "Translation key not found" errors by updating translation keys
-  - [x] Remove "ui." prefix from translation keys to match direct calls in menu.py
+  - [x] Remove "ui." prefix from translation keys to match direct calls in script/UI/menu.py
   - [x] Add comprehensive translations for English and Italian languages
   - [x] Fix language translation issue where UI elements weren't updating on language change
   - [x] Fix AttributeError for 'get_current_language' method in SimpleLanguageManager
@@ -122,27 +140,19 @@
   - [ ] Implement fuzzy matching for near-duplicate detection
   - [ ] Add customizable similarity thresholds per file type
 
-### 🌐 Version 4.0.0 (Q3 2026)
-
-#### Major Architecture Overhaul
-
-- [ ] **Plugin System**
-  - [ ] Design and implement plugin architecture
-  - [ ] Create plugin SDK for third-party developers
-  - [ ] Add plugin marketplace integration
-  - [ ] Implement custom comparison algorithm plugins
-
 ---
 
 ## 🐛 Known Issues (To Address)
 
 ### Low Priority
+
 - [ ] Minor UI glitches on high-DPI displays
 - [ ] Occasional slow loading when processing very large PDF files (>100MB)
 - [ ] Memory usage could be further optimized for extreme file collections
 - [ ] Add more comprehensive error messages for failed PDF parsing
 
 ### Medium Priority
+
 - [ ] Improve accessibility features (screen reader support, keyboard navigation)
 - [ ] Add more comprehensive logging for debugging purposes
 - [ ] Implement better error recovery mechanisms
@@ -161,6 +171,7 @@
 - [ ] Collaboration features for team environments
 
 ### Technical Improvements
+
 - [ ] Database backend for very large file collections
 - [ ] Distributed processing for enterprise-scale deployments
 - [ ] Advanced caching mechanisms
@@ -172,12 +183,15 @@
 
 ## 📝 Notes
 
-- **Priority Levels**: 
+- **Priority Levels**:
   - 🔴 High: Critical bugs and core functionality
   - 🟡 Medium: Important features and improvements
-  - 🟢 Low: Nice-to-have enhancements and optimizations
 
-- **Version Planning**: 
+### 🟢 Low: Nice-to-have enhancements and optimizations
+
+### Priority Definitions
+
+- **Version Planning**:
   - Minor versions (3.x) focus on feature additions and improvements
   - Major versions (4.0) represent significant architectural changes
   - Patch versions (3.x.x) are for bug fixes and minor updates
