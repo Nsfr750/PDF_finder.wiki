@@ -4,36 +4,18 @@ This document provides an overview of the PDF Duplicate Finder project structure
 
 ```
 PDF_finder/
-├── main.py                 # Application entry point
-├── pyproject.toml          # Modern Python project configuration
-├── setup.py                # Traditional Python setup configuration
-├── requirements.txt        # Python dependencies
-├── README.md               # Project documentation
-├── LICENSE                 # GPL-3.0 license file
-├── CHANGELOG.md            # Version history and changes
-├── CONTRIBUTING.md         # Contribution guidelines
-├── SECURITY.md             # Security policy
-├── USER_GUIDE.md           # User documentation
-├── PREREQUISITES.md        # System requirements
-├── TO_DO.md                # Development roadmap and tasks
-├── Setup.txt               # Setup instructions
-├── installer.nsi           # NSIS installer script for Windows
-├── nuitka_build_win.py     # Nuitka build script for Windows
-├── nuitka_config.toml      # Nuitka configuration file
-├── publish_to_pypi.py      # PyPI publishing automation script
-├── .gitignore              # Git ignore rules
-├── .github/                # GitHub configuration files
-├── .vscode/                # VS Code configuration
-├── assets/                 # Static assets and resources
-├── config/                 # Configuration files
-├── script/                 # Core application modules
-├── tests/                  # Test files
-├── build/                  # Build artifacts
-├── dist/                   # Distribution files
-├── dist-nuitka/            # Nuitka build output
-├── logs/                   # Application logs
-├── venv/                   # Virtual environment
-└── PDF/                    # PDF-related resources
+├── main.py                     # Application entry point
+├── requirements.txt            # Python dependencies
+├── README.md                   # Project documentation
+├── LICENSE                     # GPL-3.0 license file
+├── .gitignore                  # Git ignore rules
+├── .github/                    # GitHub configuration files
+├── .vscode/                    # VS Code configuration
+├── assets/                     # Static assets and resources
+├── config/                     # Configuration files
+├── script/                     # Core application modules
+├── tests/                      # Test files
+└── logs/                       # Application logs
 ```
 
 ## Core Application Modules (script/)
@@ -43,41 +25,47 @@ The `script/` directory contains all the core application logic:
 ```
 script/
 ├── __init__.py                     # Package initialization
-├── main_window.py                  # Main application window
-├── ui.py                           # User interface components
-├── menu.py                         # Menu system
-├── toolbar.py                      # Toolbar management
-├── scanner.py                      # PDF scanning engine
-├── pdf_utils.py                    # PDF utility functions
-├── pdf_comparator.py               # PDF comparison logic
-├── pdf_comparison.py               # PDF comparison algorithms
-├── cache_manager.py                # Cache management system
-├── hash_cache.py                   # Hash-based caching
-├── simple_lang_manager.py          # Language management system
-├── lang/                           # Language translation files
-├── settings.py                     # Application settings
-├── settings_dialog.py              # Settings dialog
-├── progress_dialog.py              # Progress tracking dialog
-├── filter_dialog.py                # Filter options dialog
-├── filters.py                      # Filter logic
-├── delete.py                       # File deletion operations
-├── recents.py                      # Recent files management
-├── gest_recent.py                  # Recent files gesture handling
-├── gest_scan.py                    # Scan gesture handling
-├── search_dup.py                   # Duplicate search functionality
-├── advanced_scan.py                # Advanced scanning options
-├── advanced_scanner.py             # Advanced scanning engine
-├── text_processor.py               # Text processing utilities
-├── utils.py                        # General utility functions
-├── drag_drop.py                    # Drag and drop functionality
-├── PDF_viewer.py                   # PDF viewer integration
-├── about.py                        # About dialog
-├── help.py                         # Help system
-├── sponsor.py                      # Sponsor information
-├── updates.py                      # Update checking system
-├── logger.py                       # Logging system
-├── view_log.py                     # Log viewer
-└── version.py                      # Version information
+├── UI/                             # User interface components
+│   ├── __init__.py                 # UI package initialization
+│   ├── about.py                    # About dialog
+│   ├── cache_manager.py            # Cache management system
+│   ├── filter_dialog.py            # Filter options dialog
+│   ├── help.py                     # Help system
+│   ├── main_window.py              # Main application window
+│   ├── menu.py                     # Menu system
+│   ├── PDF_viewer.py               # PDF viewer integration
+│   ├── progress_dialog.py          # Progress tracking dialog
+│   ├── settings_dialog.py          # Settings dialog
+│   ├── sponsor.py                  # Sponsor information
+│   ├── toolbar.py                  # Toolbar management
+│   ├── ui.py                       # Core UI components
+│   └── view_log.py                 # Log viewer
+├── utils/                          # Utility modules
+│   ├── __init__.py                 # Utils package initialization
+│   ├── advanced_scan.py            # Advanced scanning options
+│   ├── advanced_scanner.py         # Advanced scanning engine
+│   ├── delete.py                   # File deletion operations
+│   ├── drag_drop.py                # Drag and drop functionality
+│   ├── filter.py                   # Filter logic
+│   ├── gest_recent.py              # Recent files gesture handling
+│   ├── gest_scan.py                # Scan gesture handling
+│   ├── hash_cache.py               # Hash-based caching
+│   ├── logger.py                   # Logging system
+│   ├── pdf_comparator.py           # PDF comparison logic
+│   ├── pdf_comparison.py           # PDF comparison algorithms
+│   ├── pdf_utils.py                # PDF utility functions
+│   ├── recents.py                  # Recent files management
+│   ├── scanner.py                  # PDF scanning engine
+│   ├── search_dup.py               # Duplicate search functionality
+│   ├── settings.py                 # Application settings
+│   ├── text_processor.py           # Text processing utilities
+│   ├── updates.py                  # Update checking system
+│   ├── urils.py                    # Utility functions
+│   └── version.py                  # Version information
+└── lang/                           # Language and translation system
+    ├── __init__.py                 # Language package initialization
+    ├── lang_manager.py             # Language management system
+    └── LANG-FILES                  # Translation data (Python module)
 ```
 
 ### Language System (script/lang/)
@@ -85,18 +73,20 @@ script/
 ```
 script/lang/
 ├── __init__.py                     # Language package initialization
-├── en.py                           # English translations
-├── it.py                           # Italian translations
-├── es.py                           # Spanish translations
-├── fr.py                           # French translations
-├── de.py                           # German translations
-├── ru.py                           # Russian translations
-├── ua.py                           # Ukrainian translations
-├── pt.py                           # Portuguese translations
-├── ja.py                           # Japanese translations
-├── zh.py                           # Chinese translations
-├── ar.py                           # Arabic translations
-└── he.py                           # Hebrew translations
+├── lang_manager.py                 # Enhanced language management system
+├── ar.py                           # Arabic language translations
+├── en.py                           # English language translations
+├── it.py                           # Italian language translations
+├── es.py                           # Spanish language translations
+├── fr.py                           # French language translations
+├── de.py                           # German language translations
+├── pt.py                           # Portuguese language translations
+├── ru.py                           # Russian language translations
+├── uk.py                           # Ukrainian language translations
+├── ja.py                           # Japanese language translations
+├── zh.py                           # Chinese language translations
+└── he.py                           # Hebrew language translations
+    
 ```
 
 ## Static Assets (assets/)
@@ -107,6 +97,7 @@ assets/
 ├── icon.png                        # Application icon (PNG format)
 ├── logo.png                        # Application logo
 ├── screenshot.png                  # Application screenshot
+├── main_interface.png              # Application main interface
 └── version_info.txt                # Version information file
 ```
 
@@ -169,9 +160,9 @@ tests/
 - **advanced_scanner.py**: Optimized scanning algorithms
 
 ### 5. Internationalization
-- **simple_lang_manager.py**: Language management system
-- **lang/**: Translation files for multiple languages
-- **script/simple_translations.py**: Simple translation system (if exists)
+- **script/lang/lang_manager.py**: Enhanced language management system
+- **script/lang/translations.py**: Translation data as Python module
+- **12 languages supported**: English, Italian, Spanish, French, German, Portuguese, Russian, Ukrainian, Japanese, Chinese, Arabic, Hebrew
 
 ### 6. Configuration and Settings
 - **settings.py**: Settings management
@@ -190,11 +181,11 @@ tests/
 
 ## Data Flow
 
-1. **Application Startup**: `main.py` → Initialize logging → Load settings → Create main window
-2. **User Interaction**: UI events → Menu/Toolbar actions → Business logic → File operations
-3. **Scanning Process**: User selects folder → Scanner processes files → Cache stores results → UI displays duplicates
-4. **Language Switching**: User changes language → Language manager loads translations → UI updates text
-5. **Settings Management**: User modifies settings → Settings saved → Application behavior updated
+1. **Application Startup**: `main.py` → Initialize logging (`script/logger.py`) → Load settings (`script/utils/settings.py`) → Create main window (`script/UI/main_window.py`)
+2. **User Interaction**: UI events (`script/UI/`) → Menu/Toolbar actions (`script/menu.py`, `script/UI/toolbar.py`) → Business logic (`script/utils/`) → File operations
+3. **Scanning Process**: User selects folder → Scanner processes files (`script/utils/scanner.py`) → Cache stores results (`script/utils/cache_manager.py`) → UI displays duplicates (`script/UI/ui.py`)
+4. **Language Switching**: User changes language → Language manager loads translations (`script/lang/lang_manager.py`) → UI updates text
+5. **Settings Management**: User modifies settings → Settings saved (`script/utils/settings.py`) → Application behavior updated
 
 ## Build Process
 
@@ -232,11 +223,17 @@ Key Python packages used:
 
 ## Development Guidelines
 
-1. **Code Organization**: Keep related functionality in separate modules
-2. **Internationalization**: All user-facing text should use the translation system
-3. **Error Handling**: Implement proper error handling and logging
-4. **Performance**: Use caching for expensive operations
-5. **Testing**: Write tests for new functionality
-6. **Documentation**: Update documentation for new features
+1. **Code Organization**: Follow the modular structure with clear separation:
+   - `script/UI/`: All user interface components
+   - `script/utils/`: Utility modules and business logic
+   - `script/lang/`: Language and translation system
+   - Keep related functionality in separate modules
+2. **Internationalization**: All user-facing text should use the translation system via `script/lang/lang_manager.py`
+3. **Error Handling**: Implement proper error handling and logging using `script/logger.py`
+4. **Performance**: Use caching for expensive operations via `script/utils/cache_manager.py`
+5. **Testing**: Write tests for new functionality in the `tests/` directory
+6. **Documentation**: Update documentation for new features in the `docs/` directory
+7. **Import Structure**: Use proper relative imports within packages (e.g., `from .utils.scanner import PDFScanner`)
+8. **Version Management**: Update version information in `script/version.py` following Semantic Versioning 2.0.0
 
 This structure ensures maintainability, scalability, and proper separation of concerns for the PDF Duplicate Finder application.
