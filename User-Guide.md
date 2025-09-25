@@ -89,6 +89,8 @@ When you first launch PDF Duplicate Finder:
 
 The main interface is divided into several key sections:
 
+![Main Interface](assets/main_interface.png)
+
 ### Toolbar
 
 The toolbar provides quick access to main functions:
@@ -283,7 +285,7 @@ Version 3.0.0 supports 12 languages:
 - **日本語** (Japanese)
 - **한국어** (Korean)
 - **العربية** (Arabic)
-- **हिन्दी** (Hindi)
+- **עברית** (Hebrew)
 
 ### Changing Language
 
@@ -332,7 +334,7 @@ python main.py --help
 #### Python API
 
 ```python
-from script.pdf_scanner import PDFScanner
+from script.utils.scanner import PDFScanner
 
 # Create scanner instance
 scanner = PDFScanner()
@@ -393,7 +395,7 @@ Set up automatic scanning with Windows Task Scheduler:
 For advanced users, you can create custom comparison methods:
 
 ```python
-from script.comparison_engine import ComparisonEngine
+from script.utils.scanner import ComparisonEngine
 
 class CustomComparison(ComparisonEngine):
     def compare_files(self, file1, file2):
@@ -561,6 +563,13 @@ A: Download the latest version from GitHub releases and replace the old files.
 
 ## Additional Resources
 
+### Documentation
+
+- [API Documentation](docs/api/)
+- [Developer Guide](CONTRIBUTING.md)
+- [Changelog](CHANGELOG.md)
+- [Security Policy](SECURITY.md)
+
 ### Community
 
 - [GitHub Repository](https://github.com/Nsfr750/PDF_finder)
@@ -575,5 +584,5 @@ A: Download the latest version from GitHub releases and replace the old files.
 
 ---
 
-*Last Updated: September 2025*  
+*Last Updated: September 2025*
 *Version: 3.0.0*
