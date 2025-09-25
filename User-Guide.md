@@ -563,13 +563,6 @@ A: Download the latest version from GitHub releases and replace the old files.
 
 ## Additional Resources
 
-### Documentation
-
-- [API Documentation](docs/api/)
-- [Developer Guide](CONTRIBUTING.md)
-- [Changelog](CHANGELOG.md)
-- [Security Policy](SECURITY.md)
-
 ### Community
 
 - [GitHub Repository](https://github.com/Nsfr750/PDF_finder)
